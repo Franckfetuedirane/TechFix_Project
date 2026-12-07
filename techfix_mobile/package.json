@@ -12,13 +12,13 @@
   },
   "dependencies": {
     "@expo/metro-runtime": "~3.2.3",
-    "@react-navigation/bottom-tabs": "^6.0.0",
-    "@react-navigation/native": "^6.0.0",
-    "expo": "~51.0.0",
+    "@react-navigation/bottom-tabs": "^7.22.1",
+    "@react-navigation/native": "^7.5.3",
+    "expo": "~58.1.1",
     "expo-status-bar": "~1.12.1",
     "react": "18.2.0",
     "react-dom": "18.2.0",
-    "react-native": "0.74.5",
+    "react-native": "0.88.2",
     "react-native-web": "~0.19.10"
   }
 }
